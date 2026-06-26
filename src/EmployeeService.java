@@ -26,4 +26,11 @@ public class EmployeeService {
     }
 
 }
+public void deleteEmployee(int id) {
+
+    employees.removeIf(employee -> employee.getId() == id);
+
+    System.out.println("Employee Deleted");
+
+}
 }
