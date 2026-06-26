@@ -33,4 +33,18 @@ public void deleteEmployee(int id) {
     System.out.println("Employee Deleted");
 
 }
+public void searchEmployee(int id) {
+
+    for (Employee employee : employees) {
+
+        if (employee.getId() == id) {
+
+            System.out.println(employee);
+            return;
+        }
+
+    }
+
+    System.out.println("Employee Not Found");
+}
 }
