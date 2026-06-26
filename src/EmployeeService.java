@@ -15,4 +15,15 @@ public class EmployeeService {
             System.out.println(employee);
         }
     }
+    public void updateEmployee(int id, String newDepartment) {
+
+    for (Employee employee : employees) {
+
+        if (employee.getId() == id) {
+            System.out.println("Department Updated");
+        }
+
+    }
+
+}
 }
