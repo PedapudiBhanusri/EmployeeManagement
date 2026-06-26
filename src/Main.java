@@ -7,6 +7,6 @@ public class Main {
         service.addEmployee(new Employee(101, "Bhanu", "IT"));
         service.addEmployee(new Employee(102, "Rahul", "HR"));
 
-        service.viewEmployees();
+        service.searchEmployee(101);
     }
 }
